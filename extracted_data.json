@@ -1,0 +1,1879 @@
+{
+  "decisions": [
+    {
+      "id": "dec-001",
+      "title": "Start with Project Structure",
+      "summary": "Began by listing the directory structure to understand project organization, technology stack, existing documentation, and test infrastructure.",
+      "tags": [
+        "architecture",
+        "documentation",
+        "initial analysis"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Created separate docs/amazon_q/ folder",
+      "summary": "Avoided overwriting existing work and provided an alternative perspective for documentation.",
+      "tags": [
+        "documentation",
+        "organization"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Did not create per-class documentation",
+      "summary": "Code is well-structured and self-documenting; detailed class docs would be redundant.",
+      "tags": [
+        "documentation",
+        "efficiency"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Minimal frontend documentation",
+      "summary": "This is a backend-only project; only documented CORS configuration for frontend.",
+      "tags": [
+        "documentation",
+        "frontend"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-005",
+      "title": "Focused on technical implementation",
+      "summary": "Real estate business logic is evident from code; technical documentation is more valuable for developers.",
+      "tags": [
+        "documentation",
+        "business logic"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-006",
+      "title": "Interconnected Documentation",
+      "summary": "Each document references related documents to create a documentation web.",
+      "tags": [
+        "documentation",
+        "strategy"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-007",
+      "title": "Include code snippets and configuration examples",
+      "summary": "Developers learn better from examples than abstract descriptions.",
+      "tags": [
+        "documentation",
+        "examples"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-008",
+      "title": "Document multiple deployment options",
+      "summary": "Documented IIS, Azure, Docker, and Linux deployments to cater to different teams' infrastructure preferences.",
+      "tags": [
+        "documentation",
+        "deployment"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-009",
+      "title": "Dedicated security document with vulnerability analysis",
+      "summary": "Security is critical and often overlooked in documentation.",
+      "tags": [
+        "documentation",
+        "security"
+      ],
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Layered Architecture",
+      "summary": "Clear separation of concerns, testability, maintainability",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Interface-Based Repositories",
+      "summary": "Enables mocking for unit tests, loose coupling",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "AutoMapper",
+      "summary": "Reduces boilerplate mapping code, consistent transformations",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Custom Middleware",
+      "summary": "Centralized error handling, authentication, and logging",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-005",
+      "title": "DTO Separation",
+      "summary": "Security (prevent over-posting), flexibility, API contract stability",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-006",
+      "title": "Async/Await Throughout",
+      "summary": "Improved scalability and performance for I/O operations",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "ARCHITECTURE.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Connection String Configuration",
+      "summary": "Use a connection string format that supports both Windows and SQL authentication, allowing flexibility in database access.",
+      "tags": [
+        "db",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "CORS Policy Configuration",
+      "summary": "Implement a CORS policy that allows specific origins in production and all origins in development for ease of testing.",
+      "tags": [
+        "security",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Logging Levels Configuration",
+      "summary": "Set logging levels for different components to control the verbosity of logs, aiding in debugging and monitoring.",
+      "tags": [
+        "logging",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Environment-Specific Configuration",
+      "summary": "Differentiate configurations for development and production environments to enhance security and performance.",
+      "tags": [
+        "environment",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Database Schema Design",
+      "summary": "The database schema is designed to support a real estate application with entities such as Users, Products, Orders, and Inquiries. The relationships between these entities are defined to ensure data integrity and efficient querying.",
+      "tags": [
+        "db",
+        "schema",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Framework Selection",
+      "summary": "The project uses ASP.NET Core 8.0 as the framework for building the Web API due to its performance and scalability features.",
+      "tags": [
+        "architecture",
+        "framework"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Database Choice",
+      "summary": "SQL Server is chosen as the database for its compatibility with Entity Framework Core and support for complex queries.",
+      "tags": [
+        "database",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Authentication Method",
+      "summary": "Custom header-based authentication is implemented to support admin roles, providing a tailored security approach.",
+      "tags": [
+        "security",
+        "authentication"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Logging Framework",
+      "summary": "NLog is selected for logging due to its flexibility in configuring targets like file and email notifications.",
+      "tags": [
+        "logging",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-005",
+      "title": "Email Notification System",
+      "summary": "MailKit is used for sending SMTP email notifications, chosen for its ease of use and reliability.",
+      "tags": [
+        "email",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-006",
+      "title": "Mapping Strategy",
+      "summary": "AutoMapper is utilized for transforming DTOs to domain models, simplifying data handling between layers.",
+      "tags": [
+        "mapping",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-007",
+      "title": "Testing Framework",
+      "summary": "xUnit and Moq are chosen for unit and integration testing to ensure code quality and reliability.",
+      "tags": [
+        "testing",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Implement JWT Authentication",
+      "summary": "To enhance security, JWT authentication will be implemented instead of the current header-based authentication, which is easily spoofed.",
+      "tags": [
+        "authentication",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Use User Secrets for Development",
+      "summary": "User secrets will be used to store sensitive information during development instead of hardcoding them in configuration files.",
+      "tags": [
+        "development",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Use Environment Variables for Production",
+      "summary": "In production, sensitive information such as connection strings and passwords will be stored in environment variables instead of configuration files.",
+      "tags": [
+        "production",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Implement Rate Limiting",
+      "summary": "Rate limiting will be implemented to protect the API from brute force attacks.",
+      "tags": [
+        "api",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "dec-005",
+      "title": "Implement Content Security Policy",
+      "summary": "A Content Security Policy will be added to enhance security against cross-site scripting attacks.",
+      "tags": [
+        "security",
+        "csp"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Database Connection String Configuration",
+      "summary": "The connection string for the database must be updated in the appsettings.json file to connect to the correct SQL Server instance.",
+      "tags": [
+        "db",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Email Configuration Requirement",
+      "summary": "For Gmail, an App Password must be used instead of a regular password for email settings in appsettings.json.",
+      "tags": [
+        "email",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "API Design Principles",
+      "summary": "The API follows RESTful architecture with a clear separation between entities and DTOs, consistent endpoint naming, and correct usage of HTTP status codes.",
+      "tags": [
+        "api",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "api_overview.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Layered Architecture Pattern",
+      "summary": "The backend uses a Layered Architecture pattern to structure the application, ensuring separation of concerns and maintainability.",
+      "tags": [
+        "architecture",
+        "backend"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "architacture.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Dependency Direction",
+      "summary": "Dependencies flow downward only, meaning lower layers must never depend on higher layers, ensuring a clear structure and reducing coupling.",
+      "tags": [
+        "architecture",
+        "dependency"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "architacture.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Separation of Entities and DTOs",
+      "summary": "The system separates Entities and DTOs to maintain a clean API contract.",
+      "tags": [
+        "architecture",
+        "api"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "data_models.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Use of DTOs",
+      "summary": "DTOs are used to prevent direct exposure of database entities and reduce the risk of over-posting.",
+      "tags": [
+        "api",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Repository Isolation",
+      "summary": "All database interactions are handled inside repositories to centralize data access.",
+      "tags": [
+        "db",
+        "architecture",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "API reference as standalone doc",
+      "summary": "Separate from architecture; easier to maintain and reference.",
+      "tags": [
+        "documentation",
+        "api"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "agent_activity_log.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Business flows separate from API reference",
+      "summary": "Flows explain why and how, not just what.",
+      "tags": [
+        "documentation",
+        "api"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "agent_activity_log.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Security as its own doc",
+      "summary": "Security is cross-cutting and deserves focused treatment.",
+      "tags": [
+        "documentation",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "agent_activity_log.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Contributing guide with checklist",
+      "summary": "Reduces friction for new contributors.",
+      "tags": [
+        "documentation",
+        "contributing"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "agent_activity_log.md"
+      }
+    },
+    {
+      "id": "dec-005",
+      "title": "README as index",
+      "summary": "Single entry point for all docs.",
+      "tags": [
+        "documentation",
+        "index"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "agent_activity_log.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Layered Architecture",
+      "summary": "The backend follows a layered architecture with clear separation of concerns to enhance maintainability and scalability.",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Middleware Order",
+      "summary": "The order of middleware execution is defined to ensure proper handling of requests and errors, with specific middleware for error handling, authorization, and logging.",
+      "tags": [
+        "middleware",
+        "architecture"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Scoped Services",
+      "summary": "All services and repositories are registered as Scoped in the dependency injection container to ensure they are created per request.",
+      "tags": [
+        "dependency injection",
+        "services"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Authentication Method",
+      "summary": "The API does not use JWT, OAuth, or bearer tokens for authentication. Instead, it uses a custom method where the frontend stores user state and sends an 'IsAdmin' header for admin endpoints.",
+      "tags": [
+        "authentication",
+        "api"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Password Strength Requirement",
+      "summary": "The system requires a minimum password strength of 2 for user registration and password updates, validated by the IPasswordService.checkStrengthPassword method.",
+      "tags": [
+        "password",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Admin Authorization Middleware Logic",
+      "summary": "The AdminAuthorizationMiddleware checks for the 'IsAdmin' header for admin routes, allowing access only if the header is present and true, except for the public inquiry endpoint.",
+      "tags": [
+        "authorization",
+        "middleware"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "AllowedHosts Configuration",
+      "summary": "Set AllowedHosts to '*' for development but recommend specific hosts for production to enhance security.",
+      "tags": [
+        "configuration",
+        "security"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "CORS Policy",
+      "summary": "Configured CORS to allow requests from 'http://localhost:4200' and expose 'IsAdmin' header for frontend applications.",
+      "tags": [
+        "CORS",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Swagger Configuration",
+      "summary": "Enabled Swagger UI only in the Development environment to avoid exposing API documentation in Production.",
+      "tags": [
+        "swagger",
+        "development"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Implement server-side sessions or JWT for admin access",
+      "summary": "To mitigate the risk of admin header spoofing, server-side sessions or JWT with signed claims should be implemented instead of relying on client-controlled headers.",
+      "tags": [
+        "security",
+        "authentication"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Use User Secrets and environment variables for sensitive data",
+      "summary": "To protect sensitive information, connection strings and email passwords should be moved to User Secrets for local development and environment variables for production.",
+      "tags": [
+        "security",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-003",
+      "title": "Hash passwords with secure algorithms",
+      "summary": "Passwords should be hashed using bcrypt, Argon2, or ASP.NET Core Identity’s PasswordHasher to avoid exposure on breach.",
+      "tags": [
+        "security",
+        "passwords"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-004",
+      "title": "Add ownership checks for resource modification",
+      "summary": "To prevent unauthorized access, ownership checks should be added to ensure that only the resource owner can update or delete it.",
+      "tags": [
+        "security",
+        "authorization"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "dec-001",
+      "title": "Database Creation Method",
+      "summary": "The recommended method for creating the database schema is to run the SQL script located at WebApiShop/SCRIPT.txt for first-time setup.",
+      "tags": [
+        "db",
+        "setup"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "dec-002",
+      "title": "Connection String Configuration",
+      "summary": "The connection string must be configured in WebApiShop/appsettings.json, with specific parameters for SQL Server connection.",
+      "tags": [
+        "db",
+        "configuration"
+      ],
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-001",
+      "rule": "Most endpoints require user authentication via custom headers: IsAdmin: true - Required for admin-only endpoints",
+      "scope": "authentication",
+      "source": {
+        "tool": "general",
+        "file_name": "API_REFERENCE.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Error response format must include statusCode, message, and errorDetails",
+      "scope": "error handling",
+      "source": {
+        "tool": "general",
+        "file_name": "API_REFERENCE.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Use App Password for Gmail SMTP settings after enabling 2-Factor Authentication.",
+      "scope": "email",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Always ensure write access for image uploads in the static files configuration.",
+      "scope": "static files",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Use Scoped lifetime for services registered in dependency injection to ensure they are created per HTTP request.",
+      "scope": "dependency injection",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Enable response caching to improve performance for frequently accessed resources.",
+      "scope": "performance",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "OrderItems with overlapping StartDate/EndDate for the same ProductID are prevented.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Products have an IsAvailable flag that is automatically managed based on bookings.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Deleting a Product does NOT delete Orders to maintain history.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Deleting a User sets AdminInquiry.UserID to NULL.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Deleting a Category sets Product.CategoryID to NULL.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "DATABASE_SCHEMA.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Use layered architecture pattern (Controller → Service → Repository → Entity) for better separation of concerns.",
+      "scope": "architecture",
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Implement automated email alerts for inquiries to enhance user experience.",
+      "scope": "email",
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Ensure all CRUD operations for property management are implemented with proper validation.",
+      "scope": "property management",
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Use DTOs for data transfer between layers to maintain clean architecture.",
+      "scope": "architecture",
+      "source": {
+        "tool": "general",
+        "file_name": "README.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "All database queries must use EF Core LINQ to prevent SQL injection.",
+      "scope": "database",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Use separate DTOs for Create/Update operations to prevent over-posting.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "All sensitive data must be hashed or stored securely (e.g., passwords with BCrypt).",
+      "scope": "security",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Global error handling must be implemented to avoid exposing stack traces in production.",
+      "scope": "error handling",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Input validation must be performed using data annotations in DTOs.",
+      "scope": "validation",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Default CORS policy allows Angular frontend at http://localhost:4200.",
+      "scope": "CORS",
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Ensure the directory for property images exists and has write permissions.",
+      "scope": "Static Files",
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Each test should be independent",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Use separate database instances for tests",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Reset state between tests",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "One Assert Per Test (Preferred)",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Use Theory for Multiple Inputs",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-006",
+      "rule": "Test Edge Cases",
+      "scope": "testing",
+      "source": {
+        "tool": "general",
+        "file_name": "TESTING.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Create DTOs with specific naming conventions: EntityCreateDTO, EntityUpdateDTO, EntityDTO.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "# development_guide.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Services and repositories should be registered in Program.cs.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "# development_guide.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Keep controllers thin and move logic to services.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "# development_guide.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Use repositories for database queries and DTOs for API contracts.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "# development_guide.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Write tests for service logic.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "# development_guide.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Responses should follow a specific structure including success, data, and an optional message.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_overview.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Standard HTTP status codes must be used for error handling.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_overview.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Lower layers must never depend on higher layers.",
+      "scope": "architecture",
+      "source": {
+        "tool": "general",
+        "file_name": "architacture.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Sensitive values should not be stored directly in source control.",
+      "scope": "configuration",
+      "source": {
+        "tool": "general",
+        "file_name": "configuration.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Entities represent the database schema and usually map directly to tables.",
+      "scope": "data models",
+      "source": {
+        "tool": "general",
+        "file_name": "data_models.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "DTOs prevent the API from exposing internal database structures.",
+      "scope": "data models",
+      "source": {
+        "tool": "general",
+        "file_name": "data_models.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "All incoming DTOs should be validated.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Implement token-based authentication to secure endpoints.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Restrict certain endpoints to administrators using role-based authorization.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Limit request frequency to prevent abuse (rate limiting).",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Track suspicious activity through logging.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-006",
+      "rule": "Sanitize inputs to protect against injection attacks.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Test business logic in isolation",
+      "scope": "testing best practices",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Mock repositories when testing services",
+      "scope": "testing best practices",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Use integration tests for API endpoints",
+      "scope": "testing best practices",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Ensure tests are deterministic",
+      "scope": "testing best practices",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Avoid dependencies on external systems",
+      "scope": "testing best practices",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Content-Type must be application/json for request bodies unless noted otherwise.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_reference.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Admin routes require IsAdmin: true HTTP header, except for POST /api/admin/inquiry.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_reference.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "CORS allowed origin is http://localhost:4200.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_reference.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Exposed headers include IsAdmin for frontend to read user role.",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_reference.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Password must be at least 8 characters long and have a strength of at least 2 (using zxcvbn).",
+      "scope": "api",
+      "source": {
+        "tool": "general",
+        "file_name": "api_reference.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "All controllers use the convention [Route(\"api/[controller]\")] for defining routes.",
+      "scope": "controllers",
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Admin access is enforced via the IsAdmin: true HTTP header for admin endpoints.",
+      "scope": "middleware",
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Use DTOs to define API contracts and avoid exposing entities directly.",
+      "scope": "data transfer",
+      "source": {
+        "tool": "general",
+        "file_name": "architecture_and_flow.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "The frontend must send the 'IsAdmin: true' header for all admin endpoints except 'POST /api/admin/inquiry'.",
+      "scope": "frontend",
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Password strength must be validated to be greater than or equal to 2 during registration and updates.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "The 'OldPassword' must be provided when updating a password.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Skip products with TransactionType == 'Sale' or 'מכירה' during order creation.",
+      "scope": "order creation",
+      "source": {
+        "tool": "general",
+        "file_name": "business_flows.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Validate dates: both required, start < end, start not in past during order creation.",
+      "scope": "order creation",
+      "source": {
+        "tool": "general",
+        "file_name": "business_flows.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Only available products (IsAvailable == true) are returned in product listing.",
+      "scope": "product listing",
+      "source": {
+        "tool": "general",
+        "file_name": "business_flows.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Ensure wwwroot/images exists before uploading images.",
+      "scope": "image upload",
+      "source": {
+        "tool": "general",
+        "file_name": "business_flows.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Microsoft/System.Net logs capped at Info level; all other logs at Info+ to file and Error+ to email.",
+      "scope": "logging",
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Use User Secrets for local development to manage sensitive information without committing to source control.",
+      "scope": "security",
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Use `async Task` / `async Task<T>` for I/O operations.",
+      "scope": "code style",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Use `ILogger` with structured logging: `_logger.LogInformation(\"User {Id} created\", id)`.",
+      "scope": "code style",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Let `ErrorHandlingMiddleware` catch; use specific messages for `BadRequest`, `Conflict`.",
+      "scope": "code style",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Return `NotFound()` when entity not found; avoid returning null from controllers when possible.",
+      "scope": "code style",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "rule-005",
+      "rule": "Do not add circular references. DTOs and Entities should have no dependencies on Services or Repository.",
+      "scope": "project structure",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Passwords must be hashed with a strong algorithm before storage.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "CORS must be restricted to known frontend origins in production.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "All secrets must be moved out of configuration files before deployment.",
+      "scope": "deployment",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Admin access must be validated via server-side authentication, not client headers.",
+      "scope": "backend",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Do not commit real credentials to source control. Use User Secrets or environment variables in production.",
+      "scope": "security",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Ensure your frontend runs on the origin http://localhost:4200 to avoid CORS errors.",
+      "scope": "CORS",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "rule-001",
+      "rule": "Inject DatabaseFixture via IClassFixture<DatabaseFixture> in integration tests.",
+      "scope": "integration tests",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-002",
+      "rule": "Mock repositories and services in unit tests.",
+      "scope": "unit tests",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-003",
+      "rule": "Use real repositories with in-memory DB in integration tests.",
+      "scope": "integration tests",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "rule-004",
+      "rule": "Create new test files for unit and integration tests in TestProject directory.",
+      "scope": "test creation",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "id": "warn-001",
+      "area": "Authentication/Authorization",
+      "message": "Custom header-based auth (IsAdmin: true) is insecure and easily spoofed, no token validation.",
+      "severity": "high",
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "Secrets Management",
+      "message": "Passwords in appsettings.json pose a risk of credentials in source control.",
+      "severity": "high",
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "API Security",
+      "message": "Missing rate limiting, CSRF protection, request size limits, and API versioning.",
+      "severity": "medium",
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "warn-004",
+      "area": "Validation",
+      "message": "Limited input validation on DTOs.",
+      "severity": "medium",
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "warn-005",
+      "area": "Caching",
+      "message": "No caching layer for frequently accessed data.",
+      "severity": "low",
+      "source": {
+        "tool": "amazon_q",
+        "file_name": "activity_and_reasoning_log.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "Email Configuration",
+      "message": "Ensure to use secure methods for storing sensitive information like email passwords.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "CORS Configuration",
+      "message": "Allowing all origins in development can expose the application to security risks; restrict origins in production.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "CONFIGURATION.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "authentication",
+      "message": "Header-based authentication is easily spoofed, posing a high security risk.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "configuration",
+      "message": "Storing passwords in appsettings.json is a security risk.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "api",
+      "message": "API is vulnerable to brute force attacks due to lack of rate limiting.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "warn-004",
+      "area": "security",
+      "message": "Cross-site request forgery (CSRF) is possible without anti-forgery tokens.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "warn-005",
+      "area": "configuration",
+      "message": "Exposed connection string in appsettings.json could lead to security breaches.",
+      "severity": "low",
+      "source": {
+        "tool": "general",
+        "file_name": "SECURITY.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "Email Sending",
+      "message": "Verify SMTP credentials and check firewall/antivirus settings if emails are not sending.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "Database Connection",
+      "message": "Verify SQL Server is running and check connection string format if there are database connection issues.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "Port Configuration",
+      "message": "Change ports in launchSettings.json if the port is already in use.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "SETUP.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "Security",
+      "message": "Password hashing is done via plain comparison in the repository, which may expose user passwords if the repository is compromised.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "Authorization",
+      "message": "There are no ownership checks for resources, meaning any user can update any product, which poses a security risk.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "authentication_and_authorization.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "EmailSettings",
+      "message": "Credentials for SMTP should be externalized for production to avoid security risks.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "AllowedHosts",
+      "message": "Using '*' for AllowedHosts in production can expose the application to security vulnerabilities.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "configuration_reference.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "service registration",
+      "message": "Forgot to register service/repository in `Program.cs` → `InvalidOperationException` at runtime.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "middleware order",
+      "message": "Wrong middleware order → Admin check or error handling may not run as expected.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "AutoMapper",
+      "message": "Missing AutoMapper profile → Mapping exception when service returns DTO.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "warn-004",
+      "area": "repository queries",
+      "message": "SQL Server–specific query in repository → May fail with InMemory in tests; use generic LINQ where possible.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "warn-005",
+      "area": "connection string",
+      "message": "Hardcoded connection string → Use `appsettings.json` and environment-specific overrides.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "contributing_guide.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "Authentication",
+      "message": "Admin role is easily spoofed by client due to reliance on a header-based approach.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "Authorization",
+      "message": "No resource ownership checks are implemented, allowing any user to modify/delete any product.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "Data Protection",
+      "message": "Sensitive data may be logged, including request bodies, which could expose confidential information.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "security_considerations.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "SQL Connection",
+      "message": "Verify SQL Server is running; update Server in connection string if SQL connection fails.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "Database",
+      "message": "Run SCRIPT.txt or create the database manually if it does not exist.",
+      "severity": "high",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-003",
+      "area": "Port Usage",
+      "message": "Change ports in WebApiShop/Properties/launchSettings.json if the port is already in use.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-004",
+      "area": "CORS",
+      "message": "Ensure frontend URL is http://localhost:4200 or update CORS policy in Program.cs to avoid CORS errors.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-005",
+      "area": "NLog",
+      "message": "Ensure the log directory exists, or adjust fileName in nlog.config if NLog file not found.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-006",
+      "area": "MailKit/NLog",
+      "message": "Check SMTP credentials and firewall; disable email target in nlog.config if not needed.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "setup_and_install.md"
+      }
+    },
+    {
+      "id": "warn-001",
+      "area": "testing",
+      "message": "No WebApplicationFactory in current setup; controller tests would need to add it.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    },
+    {
+      "id": "warn-002",
+      "area": "database",
+      "message": "In-memory vs SQL Server: Some SQL Server–specific behavior may differ.",
+      "severity": "medium",
+      "source": {
+        "tool": "general",
+        "file_name": "testing_guide.md"
+      }
+    }
+  ]
+}
